@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style-type: none;
+            background: #333;
+        }
+        li{
+            display: inline;
+            padding: 10px;
+           
+        }
+        li a{
+             text-decoration: none;
+             font-size: 3vw;
+             color: #fff;
+        }
+         li a:hover {
+            color: #d4770d;
+            border-bottom: 3px solid #d4770d;
+         }
+         li a.active{
+            color: #06f0b5;
+            border-bottom: 3px solid #06f0b5;
+         }
+        
+         footer{
+            background: #1e8cb8;
+            padding: 10px;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            margin-right: 50px;
+
+         }
+         footer p{
+            font-size: 1.5rem;
+            text-align: center;
+         }
+         h1{
+            text-align: center;
+         }
+         .sub{
+            text-decoration: none;
+            background: #d4770d;
+            border: 1px solid #d4770d;
+            border-radius: 5px;
+            box-shadow: 0 0 25px #d4770d;
+            color: #fff;
+            font-size: 1.5rem;
+            text-align: center;
+         }
+         .sub:hover{
+            background: #06f0b5;
+            border: 1px solid #06f0b5;
+            box-shadow: 0 0 25px #06f0b5;
+            color: #000;
+         }
+         section{
+            position: fixed;
+            top: 50%;
+            left: 50%;
+         }
+         section div a{            
+            position: relative;
+            left: 30%;
+            top: 60%;
+            padding: 5px 8px;
+            
+         }
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="student.html">Student</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+    <section>
+      <div>
+    <h1>WELLCOME TO <br> <span style="color: #d4770d; text-shadow: 2px 2px #000;">WOLDIA UNIVERSITY</span></h1>
+    <a href="register.html" class="sub">Get Started</a>
+    <a href="about.html" class="sub">Learn More</a>
+    </div>
+    </section>
+    <footer>
+        <p> <span>&#169; copy right,</span> Woldia university</p>
+    </footer>
+</body>
+</html>

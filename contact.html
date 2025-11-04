@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style-type: none;
+            background: #333;
+        }
+        li{
+            display: inline;
+            padding: 10px;
+           
+        }
+        li a{
+             text-decoration: none;
+             font-size: 3vw;
+             color: #fff;
+        }
+         li a:hover{
+            color: #d4770d;
+            border-bottom: 3px solid #d4770d;
+         }
+         li a.active{
+            color: #06f0b5;
+            border-bottom: 3px solid #06f0b5;
+         }
+         footer{
+            background: #1e8cb8;
+            padding: 10px;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            margin-right: 50px;
+
+         }
+         footer p{
+            font-size: 1.5rem;
+            text-align: center;
+         }
+         .sub{
+            text-decoration: none;
+            margin-top: 15px;
+            background: #d4770d;
+            border: 1px solid #d4770d;
+            border-radius: 5px;
+            box-shadow: 0 0 25px #d4770d;
+            color: #fff;
+            font-size: 1.4rem;
+         }
+         .sub:hover{
+            background: #06f0b5;
+            border: 1px solid #06f0b5;
+            box-shadow: 0 0 25px #06f0b5;
+            color: #000;
+         }
+
+    </style>
+</head>
+<body>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li ><a href="contact.html" class="active">Contact us</a></li>
+        <li><a href="student.html">Student</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+
+    <form action="">
+        <h2>Contact us</h2>
+        <hr>
+        <label for="name">Name</label><br>
+        <input id="name" type="text"><br>
+        <label for="email">Email</label><br>
+        <input id="email" type="Email"><br>
+        <label for="txt">Send Message</label><br>
+        <textarea name="txt" id="txt" rows="10" cols="30" placeholder="enter your comments here"></textarea><br>
+        <a class="sub" href="mailto:xhavirh@gmail.com">Send</a>
+
+    </form>
+
+    <footer>
+        <p> <span>&#169; copy right,</span> Woldia university</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <style>
+        ul{
+            list-style-type: none;
+            background: #333;
+        }
+        li{
+            display: inline;
+            padding: 10px;
+           
+        }
+        li a{
+             text-decoration: none;
+             font-size: 3vw;
+             color: #fff;
+        }
+         li a:hover{
+            color: #d4770d;
+            border-bottom: 3px solid #d4770d;
+         }
+         li a.active{
+            color: #06f0b5;
+            border-bottom: 3px solid #06f0b5;
+         }
+         footer{
+            background: #1e8cb8;
+            padding: 10px;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            margin-right: 50px;
+
+         }
+         footer p{
+            font-size: 1.5rem;
+            text-align: center;
+         }
+         form{
+            margin: 20px auto;
+            border: 1px solid #000;
+            width: 20%;
+            text-align: center;
+            padding: 40px;
+            border-radius: 8px;
+         }
+         .sub{
+            margin-top: 10px;
+            background: #d4770d;
+            border: 1px solid #d4770d;
+            border-radius: 5px;
+            box-shadow: 0 0 25px #d4770d;
+            color: #fff;
+            font-size: 1rem;
+         }
+         .sub:hover{
+            background: #06f0b5;
+            border: 1px solid #06f0b5;
+            box-shadow: 0 0 25px #06f0b5;
+            color: #000;
+         }
+         
+
+    </style>
+</head>
+<body>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="student.html">Student</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+
+     <h2 style="text-align: center;">Login Page</h2>
+     <form action="" method="get">
+        <label for="">Email</label><br>
+        <input id="email" type="email" required><br>
+        <label for="">Password</label><br>
+        <input id="password" type="password" required><br>
+         <input  class="sub" type="submit">
+         <input class="sub" type="reset">
+     </form>
+
+    <footer>
+        <p> <span>&#169; copy right,</span> Woldia university</p>
+    </footer>
+</body>
+</html>
